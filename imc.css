@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17202a;
+  background:
+    linear-gradient(135deg, rgba(19, 124, 116, 0.18), transparent 38%),
+    linear-gradient(315deg, rgba(230, 126, 34, 0.18), transparent 35%),
+    #f5f7fb;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.calculadora {
+  width: min(100%, 430px);
+  padding: 28px;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(23, 32, 42, 0.12);
+}
+
+.cabecalho {
+  margin-bottom: 24px;
+}
+
+.tag {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #0f766e;
+  background: #dff7f3;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+p {
+  margin: 10px 0 0;
+  color: #52616f;
+  line-height: 1.5;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  height: 46px;
+  margin-bottom: 8px;
+  padding: 0 14px;
+  border: 1px solid #b9c6d3;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+}
+
+button {
+  height: 48px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  background: #0f766e;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+.resultado {
+  min-height: 70px;
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  color: #334155;
+  background: #eef4f8;
+  line-height: 1.5;
+}
+
+.resultado strong {
+  display: block;
+  color: #17202a;
+  font-size: 1.5rem;
+}
+
+.resultado.erro {
+  color: #8a1f11;
+  background: #ffe9e4;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 16px;
+  }
+
+  .calculadora {
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
